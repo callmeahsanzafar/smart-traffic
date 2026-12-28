@@ -1,0 +1,148 @@
+{
+  "seed": 42,
+  "counting": {
+    "frames": 190,
+    "ground_truth": 12,
+    "count": 12,
+    "events": [
+      {
+        "frame": 50,
+        "track_id": 1,
+        "cx": 109.5,
+        "cy": 250.5
+      },
+      {
+        "frame": 58,
+        "track_id": 2,
+        "cx": 239.5,
+        "cy": 252.5
+      },
+      {
+        "frame": 64,
+        "track_id": 3,
+        "cx": 369.5,
+        "cy": 255.1
+      },
+      {
+        "frame": 95,
+        "track_id": 4,
+        "cx": 109.5,
+        "cy": 251.5
+      },
+      {
+        "frame": 98,
+        "track_id": 5,
+        "cx": 239.5,
+        "cy": 252.7
+      },
+      {
+        "frame": 100,
+        "track_id": 6,
+        "cx": 369.5,
+        "cy": 254.5
+      },
+      {
+        "frame": 125,
+        "track_id": 8,
+        "cx": 239.5,
+        "cy": 254.5
+      },
+      {
+        "frame": 127,
+        "track_id": 7,
+        "cx": 109.5,
+        "cy": 251.4
+      },
+      {
+        "frame": 133,
+        "track_id": 9,
+        "cx": 369.5,
+        "cy": 250.0
+      },
+      {
+        "frame": 150,
+        "track_id": 10,
+        "cx": 109.5,
+        "cy": 256.1
+      },
+      {
+        "frame": 167,
+        "track_id": 11,
+        "cx": 239.5,
+        "cy": 252.0
+      },
+      {
+        "frame": 177,
+        "track_id": 12,
+        "cx": 369.5,
+        "cy": 252.8
+      }
+    ]
+  },
+  "signal_scenarios": [
+    {
+      "duration_s": 1800,
+      "seed": 42,
+      "rates_veh_per_s": {
+        "North": 0.1,
+        "East": 0.03,
+        "South": 0.09,
+        "West": 0.025
+      },
+      "avg_wait_improvement_pct": 35.4,
+      "name": "Asymmetric peak (busy N-S road)",
+      "fixed": {
+        "controller": "fixed-time (equal split)",
+        "vehicles_arrived": 440,
+        "vehicles_served": 421,
+        "vehicles_still_queued": 19,
+        "avg_wait_s": 69.32,
+        "p95_wait_s": 148.3,
+        "max_wait_s": 203.56,
+        "max_queue_vehicles": 19
+      },
+      "adaptive": {
+        "controller": "adaptive (queue-proportional)",
+        "vehicles_arrived": 440,
+        "vehicles_served": 429,
+        "vehicles_still_queued": 11,
+        "avg_wait_s": 44.81,
+        "p95_wait_s": 99.95,
+        "max_wait_s": 131.21,
+        "max_queue_vehicles": 18
+      }
+    },
+    {
+      "duration_s": 1800,
+      "seed": 42,
+      "rates_veh_per_s": {
+        "North": 0.09,
+        "East": 0.06,
+        "South": 0.085,
+        "West": 0.055
+      },
+      "avg_wait_improvement_pct": -1.6,
+      "name": "Balanced demand",
+      "fixed": {
+        "controller": "fixed-time (equal split)",
+        "vehicles_arrived": 520,
+        "vehicles_served": 502,
+        "vehicles_still_queued": 18,
+        "avg_wait_s": 50.15,
+        "p95_wait_s": 118.04,
+        "max_wait_s": 173.28,
+        "max_queue_vehicles": 20
+      },
+      "adaptive": {
+        "controller": "adaptive (queue-proportional)",
+        "vehicles_arrived": 520,
+        "vehicles_served": 507,
+        "vehicles_still_queued": 13,
+        "avg_wait_s": 50.95,
+        "p95_wait_s": 116.75,
+        "max_wait_s": 152.81,
+        "max_queue_vehicles": 16
+      }
+    }
+  ]
+}
